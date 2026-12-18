@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "iw3sp_demofix", "iw3sp_demofix.vcxproj", "{9ECB76DC-C224-4CC9-BFB6-9A9DBC5BACBF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9ECB76DC-C224-4CC9-BFB6-9A9DBC5BACBF}.Debug|x86.ActiveCfg = Debug|Win32
+		{9ECB76DC-C224-4CC9-BFB6-9A9DBC5BACBF}.Debug|x86.Build.0 = Debug|Win32
+		{9ECB76DC-C224-4CC9-BFB6-9A9DBC5BACBF}.Release|x86.ActiveCfg = Release|Win32
+		{9ECB76DC-C224-4CC9-BFB6-9A9DBC5BACBF}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F3414361-B1BB-44FC-9637-EBA26A59E6E3}
+	EndGlobalSection
+EndGlobal
